@@ -1,0 +1,25 @@
+body{
+  font-family: "Monsieur La Doulaise", cursive;
+  padding: 25px;
+  text-align: center;
+  background: rgba(4, 228, 248, 0.962);       
+}
+img{
+  width:600px;
+  height:250px;
+}
+
+.title {
+	color: #000000;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg);}
+  100%{transform:rotate(360deg);}
+}
+
+.clopenimage{
+    animation: spin 5s reverse linear infinite;
+} 
+  img:hover{ 
+    transform:scale(2.5);
+  }
