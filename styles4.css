@@ -1,0 +1,25 @@
+.title {
+	color: #51ff00;
+}
+body{
+font-family: "Pinyon Script", cursive;
+  padding: 25px;
+  text-align: right;
+  background: rgb(255, 0, 0);       
+}
+@keyframes spin {
+  0% { transform: rotate(0deg);}
+  100%{transform:rotate(360deg);}
+}
+Img:hover{
+transform:scaleX(-80px)scaleY(0px);
+}
+.creepImg{
+    animation: spin 5s reverse linear infinite;
+    height:200px;
+    width:200px;
+} 
+.shrinkImg{
+  width:600px;
+  height:600px;
+}
