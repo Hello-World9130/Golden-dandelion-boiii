@@ -1,0 +1,20 @@
+
+.title {
+	color: #6200ff;
+}
+
+body{
+  font-family: "Slackey", sans-serif;
+  padding: 25px;
+  text-align: center;
+  background: rgb(0, 0, 0);       
+}
+img{
+  width:600px;
+  height:400px;
+}     
+  img:hover{ 
+    transform:rotate(295deg)
+  }
+
+
