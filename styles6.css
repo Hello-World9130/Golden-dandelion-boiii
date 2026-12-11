@@ -1,0 +1,14 @@
+.title {
+	color: #000000;
+}
+body{
+  font-family: "Libre Barcode 39 Extended Text", system-ui;
+  padding: 25px;
+  text-align: left;
+  background: rgb(255, 0, 225);       
+}
+img:hover{
+  transform:rotate(90deg);
+  transform:scaleX(40px)scaleY(80px);
+}
+
