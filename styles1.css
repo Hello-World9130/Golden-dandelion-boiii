@@ -1,0 +1,13 @@
+body{
+  padding: 25px;
+  text-align: center;
+  background: black;
+}
+.title {
+	color: #ff00d9;
+}
+  img:hover{
+    transform:scale(3);
+  }
+
+  
