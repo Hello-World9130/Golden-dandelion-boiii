@@ -1,0 +1,16 @@
+.title {
+	color: #ffdd00;
+}
+body{
+  font-family: "Bitcount Grid Double", system-ui;
+  padding: 25px;
+  text-align: left;
+  background: rgb(0, 0, 0);       
+}
+img{
+  width: 600px;
+  height: 400px;
+}
+img:hover{
+  box-shadow: 0 0 800px rgb(255, 255, 0);
+}
